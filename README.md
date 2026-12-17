@@ -1,0 +1,2 @@
+# arxiv_notion_bot_shared
+arxiv-phで新規に投稿される論文について、自分と関連のあるものが1日1回notionで届くようにするbotです
